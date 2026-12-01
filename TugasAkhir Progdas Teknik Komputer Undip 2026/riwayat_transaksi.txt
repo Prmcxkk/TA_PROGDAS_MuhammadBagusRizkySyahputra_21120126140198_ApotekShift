@@ -1,0 +1,40 @@
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+2026-12-01 08:27:19 | TAMBAH      | R001 | Raul | Shift Pagi | 4 item, Rp 110.200
+2026-12-01 08:27:23 | PROSES      | R001 | Raul | Shift Pagi | diracik, total Rp 110.200
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+2026-12-01 08:54:47 | TAMBAH      | R001 | wawww | Shift Pagi | 1 item, Rp 171.000
+2026-12-01 08:54:50 | PROSES      | R001 | wawww | Shift Pagi | diracik, total Rp 171.000
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+=== SESI BARU | Shift Pagi ===
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+2026-12-01 13:08:19 | OBAT-BARU    | OBT009 | Panadol Merah | Bebas | Rp 15.000 | stok 50 strip
+2026-12-01 13:09:03 | TAMBAH      | R001 | WWW | Shift Pagi | 1 item, Rp 634.500
+2026-12-01 13:09:35 | PROSES      | R001 | WWW | Shift Pagi | diracik, total Rp 634.500
+2026-12-01 13:26:23 | OBAT-BARU    | OBT010 | 11 | Bebas | Rp 100.001 | stok 10 strip
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+2026-12-01 13:35:23 | OBAT-BARU    | OBT009 | Paracetamol | Bebas | Rp 10.000 | stok 5 strip
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+=== SESI SELESAI ===
+=== SESI BARU | Shift Pagi ===
+2026-12-01 13:59:52 | OBAT-BARU    | OBT009 | awdawdddawddawd | Bebas | Rp 10.000 | stok 10 strip
+=== SESI SELESAI ===
+=== SESI BARU | Shift Siang ===
+=== SESI SELESAI ===
