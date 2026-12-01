@@ -1,0 +1,13 @@
+Modul praktikum yang dipakai:
+   Modul 1 (Variabel, Tipe Data, Array) : konstanta, data awal obat, list/array
+   Modul 2 (Pengkondisian)              : validasi input, diskon, status stok
+   Modul 3 (Perulangan)                 : for/while untuk hitung total, tabel
+   Modul 4 (Function & Method)          : format_rupiah, hitung_diskon, dll.
+   Modul 5 (OOP I)                      : class, constructor, inheritance
+   Modul 6 (OOP II)                     : encapsulation, getter/setter,
+                                          abstraction, polymorphism
+   Modul 7 (Stack & Queue)              : AntreanPeracikan (FIFO),
+                                          StackRevisi (LIFO)
+   Modul 8 (GUI)                        : tkinter (Label, Entry, Button,
+                                          Combobox, Treeview, messagebox)
+ Tambahan: penyimpanan riwayat transaksi ke file riwayat_transaksi.txt
